@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026 deals, checked</title>
+<meta name="description" content="48 real Black Friday and Cyber Monday deals at 6 stores, each price checked 28 Nov 2026 with an honest deal signal.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">Black Friday · 27 Nov — Cyber Monday · 30 Nov 2026</p>
+    <h1>DealHound</h1>
+    <p class="tagline">Real Black Friday deals, checked by hand — not scraped, not guessed.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Find deals">
+    <input id="search" type="search" placeholder="Search deals, brands, products…" aria-label="Search deals">
+    <label>Category
+      <select id="category" aria-label="Filter by category"></select>
+    </label>
+    <label>Store
+      <select id="store" aria-label="Filter by store"></select>
+    </label>
+    <label>At least
+      <select id="minoff" aria-label="Minimum discount"></select>
+    </label>
+    <label>Sort
+      <select id="sort" aria-label="Sort deals"></select>
+    </label>
+    <label class="check"><input id="newlows" type="checkbox"> New lows only</label>
+    <button id="clear" type="button">Clear</button>
+  </section>
+
+  <p id="result-count" class="count" aria-live="polite"></p>
+
+  <section id="deal-list" class="deals" aria-label="Deals"></section>
+
+  <section id="compare" class="compare" aria-label="Same product compared across stores"></section>
+
+  <section class="method" aria-label="How we checked">
+    <h2>How these prices were checked</h2>
+    <p>Every deal on this page was read from a named deal source on <strong>28 Nov 2026, 22:00 WIB</strong> (15:00 UTC). Each card names its source and shows the evidence behind its signal: <strong>NEW LOW</strong> means the lowest price we could verify, <strong>STRONG DEAL</strong> means a steep cut on a product that rarely drops this far, <strong>ROUTINE</strong> means a small or frequent discount — still a saving, just not a special one.</p>
+    <p>Discounts are computed from the two prices shown, so the percentage always matches. Store links go to the store itself; the source link on each card is the article where we read the price. Prices can move or sell out — check the price at checkout before you pay.</p>
+    <p>Sale windows: Amazon Black Friday Week runs 19–30 Nov; Walmart Black Friday Deals 23–29 Nov, Cyber Monday 30 Nov–2 Dec; Target Black Friday sale 22–29 Nov; Best Buy doorbusters end 28 Nov, Cyber Sunday–Monday 29–30 Nov.</p>
+  </section>
+</main>
+
+<footer>
+  <p>DealHound — an independent deal finder for Black Friday 2026. Not affiliated with Amazon, Walmart, Best Buy, Target, Newegg or eBay. Store names are used only to say where each deal was found.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
